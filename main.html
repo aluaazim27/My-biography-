@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Портфолио | Алуа</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Алуа Азим</h1>
+    <nav>
+        <button onclick="showSection('bio')" class="active">Биография</button>
+        <button onclick="showSection('hobby')">Хобби</button>
+        <button onclick="showSection('projects')">Проекты</button>
+        <button onclick="showSection('travel')">Путешествия</button>
+    </nav>
+</header>
+
+<div class="container">
+
+    <section id="bio" class="active">
+        <h2>Биография</h2>
+        <p>
+            Меня зовут Алуа Азим. Я ученица 10 Е класса РФМШ, обучаюсь на русском отделении.  
+            Я интересуюсь точными науками, особенно химией, и активно участвую в школьной и проектной деятельности.  
+            Мне важно не только хорошо учиться, но и развивать навыки коммуникации, лидерства и командной работы.  
+            В будущем я планирую поступать в зарубежный университет и связать свою профессию с медициной.
+        </p>
+         <div class="photos">
+            <img src="images/photos11.jpg" alt="Childhood">
+            <img src="images/photo10.jpeg" alt="Me">
+        </div>
+    </section>
+
+    <section id="hobby">
+        <h2>Хобби</h2>
+        <ul>
+            <li>Плавание — поддерживает физическую форму, развивает дисциплину и выносливость</li>
+            <li>Дебаты — развивают критическое мышление, уверенность в себе и умение аргументировать</li>
+            <li>SMM и медиа — создание контента и продвижение проектов в соцсетях</li>
+        </ul>
+    </section>
+
+    <section id="projects">
+        <h2>Проекты и активность</h2>
+        <ol>
+            <li>
+                <strong>Fizmat Team — заместитель председателя:</strong>  
+                Организация мероприятий, координация проектов, помощь в проведении ивентов и работе с волонтёрами.
+            </li>
+            <li>
+                <strong>Волонтёрская деятельность — помощь детям с ДЦП:</strong>  
+                Поддержка в учебном процессе, участие в занятиях для социализации и адаптации детей.
+            </li>
+        </ol>
+        <div class="photos">
+            <img src="images/photo2.jpg" alt="Fizmat Team">
+            <img src="images/photo1.jpeg" alt="Волонтёры">
+        </div>
+    </section>
+
+    <section id="travel">
+        <h2>Путешествия</h2>
+        <p>
+            🇻🇳 Вьетнам (Фукуок) — знакомство с культурой Юго-Восточной Азии<br>
+            🇹🇷 Турция — история и традиции<br>
+            🇷🇺 Россия — города и образовательная среда<br>
+            🇦🇪 Дубай (ОАЭ) — современная архитектура и международное деловое окружение<br>
+            🇺🇸 США (Чикаго, Вашингтон, Нью-Йорк) — международный опыт, современные города и образование
+        </p>
+        <div class="photos">
+            <img src="images/photo3.jpg" alt="Вьетнам">
+            <img src="images/photo4.jpeg" alt="Вьетнам">
+            <img src="images/photo6.jpg" alt="США">
+            <img src="images/photo7.jpg" alt="США">
+            <img src="images/photo8.jpg" alt="США">
+            <img src="images/photo9.jpeg" alt="Дубай">
+        </div>
+    </section>
+
+</div>
+<footer style="text-align: center; padding: 20px; background-color: #ffb6c1; color: white;">
+        <p>Связаться со мной:</p>
+        <p>Email: <a href="mailto:a1ua.azim@mail.ru" style="color:white; text-decoration: underline;">a1ua.azim@mail.ru</a></p>
+        <p>Телефон: <a href="tel:+77775907959" style="color:white; text-decoration: underline;">+7 777 590 79 59</a></p>
+        <p>
+            Соцсети: 
+            <a href="https://instagram.com/faualu?igsh=MW9ram04ejZ3cHhqeQ%3D%3D&utm_source=qr" target="_blank" style="color:white; text-decoration: underline;">Instagram</a> | 
+            <a href="https://t.me/radrigio" target="_blank" style="color:white; text-decoration: underline;">Telegram</a>
+        </p>
+    </footer>
+</body>
+<script>
+function showSection(id) {
+    const sections = document.querySelectorAll('section');
+    sections.forEach(sec => sec.classList.remove('active'));
+
+    const buttons = document.querySelectorAll('nav button');
+    buttons.forEach(btn => btn.classList.remove('active'));
+
+    document.getElementById(id).classList.add('active');
+    document.querySelector(`nav button[onclick="showSection('${id}')"]`).classList.add('active');
+}
+</script>
+
+</body>
+</html>

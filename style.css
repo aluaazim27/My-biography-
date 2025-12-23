@@ -1,0 +1,132 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #ffe6f0;
+}
+
+.center-page {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: linear-gradient(to right, pink, white, lightgreen);
+}
+
+.welcome-card {
+    background-color: rgb(204, 170, 200);
+    padding: 40px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+.welcome-card h1 {
+    margin-bottom: 10px;
+}
+
+.welcome-card p {
+    margin-bottom: 20px;
+    font-size: 18px;
+}
+
+
+.btn {
+    display: inline-flex;
+    align-items: center;
+    padding: 12px 25px;
+    background-color: #ff69b4;
+    color: rgb(128, 235, 239);
+    font-size: 18px;
+    font-weight: bold;
+    text-decoration: none;
+    border-radius: 25px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background-color: #ff4c9a;
+    transform: translateY(-2px);
+}
+
+.btn .icon {
+    margin-right: 8px;
+    font-size: 20px;
+}
+
+header {
+    background-color: #ffb6c1;
+    text-align: center;
+    padding: 20px;
+    color: white;
+}
+
+nav button {
+    margin: 5px;
+    padding: 8px 15px;
+    border: none;
+    border-radius: 8px;
+    background-color: white;
+    color: #ff69b4;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+nav button:hover,
+nav button.active {
+    background-color: #ff69b4;
+    color: white;
+}
+
+.container {
+    max-width: 900px;
+    margin: 20px auto;
+    padding: 20px;
+}
+
+section {
+    display: none;
+    background-color: white;
+    padding: 20px;
+    border-radius: 12px;
+    margin-bottom: 20px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    opacity: 0;
+    transform: translateY(10px);
+    transition: opacity 0.4s ease, transform 0.4s ease;
+}
+
+section.active {
+    display: block;
+    opacity: 1;
+    transform: translateY(0);
+}
+
+h2 {
+    color: #ff69b4;
+}
+
+.photos {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 15px;
+}
+
+.photos img {
+    width: 48%;
+    border-radius: 12px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+@media (max-width: 600px) {
+    nav button {
+        width: 100%;
+    }
+
+    .photos img {
+        width: 100%;
+    }
+}
